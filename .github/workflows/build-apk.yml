@@ -22,11 +22,11 @@ jobs:
       - name: Grant execute permission for gradlew
         run: chmod +x gradlew
 
-      - name: Build Unsigned Release APK
-        run: ./gradlew assembleRelease
+      - name: Build Debug APK
+        run: ./gradlew assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: WA-PowerKit-v1.1-unsigned
-          path: app/build/outputs/apk/release/*.apk
+          name: WA-PowerKit-v1.1-apk
+          path: app/build/outputs/apk/debug/*.apk
