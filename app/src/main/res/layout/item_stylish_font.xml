@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/cardFontItem"
+    style="@style/Widget.WAPowerKit.Card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    android:clickable="true"
+    android:focusable="true"
+    app:cardCornerRadius="20dp"
+    app:cardElevation="4dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="14dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="10dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvStyleName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_pill_badge"
+                android:fontFamily="@font/plus_jakarta_sans"
+                android:paddingHorizontal="9dp"
+                android:paddingVertical="3dp"
+                android:textColor="@color/card_sunset_mid"
+                android:textSize="10.5sp"
+                android:textStyle="bold"
+                tools:text="Bold Script" />
+
+            <TextView
+                android:id="@+id/tvStyledPreview"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textColor="?attr/colorOnSurface"
+                android:textSize="17sp"
+                tools:text="𝓦𝓐 𝓟𝓸𝔀𝓮𝓻𝓚𝓲𝓽" />
+        </LinearLayout>
+
+        <!-- Direct Send to WhatsApp Icon Button -->
+        <ImageButton
+            android:id="@+id/btnSendStyleWhatsApp"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginEnd="6dp"
+            android:background="@drawable/bg_fab_circle_emerald"
+            android:contentDescription="@string/stylish_send_whatsapp_btn"
+            android:padding="13dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_send"
+            app:tint="@color/white" />
+
+        <!-- One-Tap Copy Icon Button (48dp touch target) -->
+        <ImageButton
+            android:id="@+id/btnCopyStyle"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_utility_pill"
+            android:contentDescription="@string/repeater_copy_btn"
+            android:padding="13dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_copy" />
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,6 @@
+{
+  "name": "WA PowerKit",
+  "description": "A modern offline utility toolkit featuring an animated splash screen, local profile onboarding, and Material Design 3 emerald-gradient aesthetics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

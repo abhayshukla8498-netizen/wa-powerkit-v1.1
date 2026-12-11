@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/lockRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_splash_gradient"
+    tools:context=".AppLockActivity">
+
+    <LinearLayout
+        android:id="@+id/llLockContainer"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingHorizontal="28dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintWidth_max="420dp">
+
+        <FrameLayout
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:background="@drawable/bg_glass_card">
+
+            <ImageView
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_gravity="center"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_lock"
+                app:tint="@color/teal_electric" />
+        </FrameLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:fontFamily="@font/outfit"
+            android:text="@string/lock_title"
+            android:textColor="@color/text_primary_dark"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvLockSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:fontFamily="@font/plus_jakarta_sans"
+            android:text="@string/lock_subtitle"
+            android:textColor="@color/text_secondary_dark"
+            android:textSize="13.5sp" />
+
+        <!-- 4 PIN Dots -->
+        <LinearLayout
+            android:id="@+id/llPinDots"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <View
+                android:id="@+id/pinDot1"
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:layout_marginHorizontal="8dp"
+                android:background="@drawable/bg_pin_dot_empty" />
+
+            <View
+                android:id="@+id/pinDot2"
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:layout_marginHorizontal="8dp"
+                android:background="@drawable/bg_pin_dot_empty" />
+
+            <View
+                android:id="@+id/pinDot3"
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:layout_marginHorizontal="8dp"
+                android:background="@drawable/bg_pin_dot_empty" />
+
+            <View
+                android:id="@+id/pinDot4"
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:layout_marginHorizontal="8dp"
+                android:background="@drawable/bg_pin_dot_empty" />
+        </LinearLayout>
+
+        <!-- Numeric Keypad -->
+        <GridLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:columnCount="3"
+            android:rowCount="4">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key1"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="74dp"
+                android:layout_height="64dp"
+                android:layout_margin="8dp"
+                android:fontFamily="@font/outfit"
+                android:text="1"
+                android:textSize="22sp"
+                app:cornerRadius="20dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key2"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="74dp"
+                android:layout_height="64dp"
+                android:layout_margin="8dp"
+                android:fontFamily="@font/outfit"
+                android:text="2"
+                android:textSize="22sp"
+                app:cornerRadius="20dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key3"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="74dp"
+                android:layout_height="64dp"
+                android:layout_margin="8dp"
+                android:fontFamily="@font/outfit"
+                android:text="3"
+                android:textSize="22sp"
+                app:cornerRadius="20dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key4"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="74dp"
+                android:layout_height="64dp"
+                android:layout_margin="8dp"
+                android:fontFamily="@font/outfit"
+                android:text="4"
+                android:textSize="22sp"
+                app:cornerRadius="20dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key5"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="74dp"
+                android:layout_height="64dp"
+                android:layout_margin="8dp"
+                android:fontFamily="@font/outfit"
+                android:text="5"
+                android:textSize="22sp"
+                app:cornerRadius="20dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key6"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="74dp"
+                android:layout_height="64dp"
+                android:layout_margin="8dp"
+                android:fontFamily="@font/outfit"
+                android:text="6"
+                android:textSize="22sp"
+                app:cornerRadius="20dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key7"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="74dp"
+                android:layout_height="64dp"
+                android:layout_margin="8dp"
+                android:fontFamily="@font/outfit"
+                android:text="7"
+                android:textSize="22sp"
+                app:cornerRadius="20dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key8"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="74dp"
+                android:layout_height="64dp"
+                android:layout_margin="8dp"
+                android:fontFamily="@font/outfit"
+                android:text="8"
+                android:textSize="22sp"
+                app:cornerRadius="20dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key9"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="74dp"
+                android:layout_height="64dp"
+                android:layout_margin="8dp"
+                android:fontFamily="@font/outfit"
+                android:text="9"
+                android:textSize="22sp"
+                app:cornerRadius="20dp" />
+
+            <ImageButton
+                android:id="@+id/btnBiometricUnlock"
+                android:layout_width="74dp"
+                android:layout_height="64dp"
+                android:layout_margin="8dp"
+                android:background="@drawable/bg_glass_card"
+                android:contentDescription="@string/lock_fingerprint_desc"
+                android:padding="18dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_fingerprint" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key0"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="74dp"
+                android:layout_height="64dp"
+                android:layout_margin="8dp"
+                android:fontFamily="@font/outfit"
+                android:text="0"
+                android:textSize="22sp"
+                app:cornerRadius="20dp" />
+
+            <ImageButton
+                android:id="@+id/keyBackspace"
+                android:layout_width="74dp"
+                android:layout_height="64dp"
+                android:layout_margin="8dp"
+                android:background="@drawable/bg_glass_card"
+                android:contentDescription="@string/lock_backspace_desc"
+                android:padding="18dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_backspace" />
+        </GridLayout>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

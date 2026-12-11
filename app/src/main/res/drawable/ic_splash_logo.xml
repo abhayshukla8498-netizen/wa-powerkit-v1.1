@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Outer Hexagonal Shield Container -->
+    <path
+        android:pathData="M60,8 L104,33.5 L104,86.5 L60,112 L16,86.5 L16,33.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="16"
+                android:startY="8"
+                android:endX="104"
+                android:endY="112"
+                android:type="linear">
+                <item android:color="#FF0E352D" android:offset="0.0" />
+                <item android:color="#FF092226" android:offset="0.55" />
+                <item android:color="#FF1E1740" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Luminous Gradient Shield Border -->
+    <path
+        android:pathData="M60,10 L102,34.5 L102,85.5 L60,110 L18,85.5 L18,34.5 Z"
+        android:strokeWidth="3.5"
+        android:fillColor="#00000000">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="18"
+                android:startY="10"
+                android:endX="102"
+                android:endY="110"
+                android:type="linear">
+                <item android:color="#FF00A86B" android:offset="0.0" />
+                <item android:color="#FF00E5FF" android:offset="0.5" />
+                <item android:color="#FF7C4DFF" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Inner Chat-Bubble Arc Ring -->
+    <path
+        android:pathData="M60,25 C79.3,25 95,40.7 95,60 C95,79.3 79.3,95 60,95 C52.8,95 46.1,92.8 40.6,89.1 L28,92.5 L31.6,80.3 C27.4,74.6 25,67.6 25,60 C25,40.7 40.7,25 60,25 Z"
+        android:strokeWidth="2.5"
+        android:fillColor="#1800E5FF">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="25"
+                android:startY="25"
+                android:endX="95"
+                android:endY="95"
+                android:type="linear">
+                <item android:color="#AA00E5FF" android:offset="0.0" />
+                <item android:color="#AA00A86B" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Bold Glowing Power Bolt -->
+    <path
+        android:pathData="M66.5,28 L43,62.5 L57.5,62.5 L52,92 L78,55.5 L62.8,55.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="43"
+                android:startY="28"
+                android:endX="78"
+                android:endY="92"
+                android:type="linear">
+                <item android:color="#FF00E5FF" android:offset="0.0" />
+                <item android:color="#FF00C982" android:offset="0.52" />
+                <item android:color="#FF9E7BFF" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Top-right Sparkle Accent -->
+    <path
+        android:fillColor="#FF00E5FF"
+        android:pathData="M86,33 L87.8,37.2 L92,39 L87.8,40.8 L86,45 L84.2,40.8 L80,39 L84.2,37.2 Z" />
+</vector>

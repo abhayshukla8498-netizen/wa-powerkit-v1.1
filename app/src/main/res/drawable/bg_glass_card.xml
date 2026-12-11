@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Subtle outer luminous gradient border -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="20dp" />
+            <gradient
+                android:angle="135"
+                android:startColor="#6600E5FF"
+                android:centerColor="#4400A86B"
+                android:endColor="#667C4DFF"
+                android:type="linear" />
+        </shape>
+    </item>
+    <!-- Translucent dark-emerald glass inner body -->
+    <item
+        android:bottom="1.5dp"
+        android:left="1.5dp"
+        android:right="1.5dp"
+        android:top="1.5dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="19dp" />
+            <gradient
+                android:angle="135"
+                android:startColor="#E60E2420"
+                android:centerColor="#D90B1C19"
+                android:endColor="#E613182E"
+                android:type="linear" />
+        </shape>
+    </item>
+</layer-list>

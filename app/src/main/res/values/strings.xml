@@ -1,0 +1,518 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WA PowerKit</string>
+    <string name="splash_tagline">Your Smart Offline Toolkit</string>
+    <string name="splash_offline_badge">100% Offline • Instant &amp; Private</string>
+    <string name="splash_logo_desc">WA PowerKit logo</string>
+
+    <string name="onboarding_badge">LOCAL PROFILE SETUP</string>
+    <string name="onboarding_title">Welcome to PowerKit</string>
+    <string name="onboarding_subtitle">Personalize your offline workspace in seconds. Stored securely on your device.</string>
+    <string name="onboarding_name_label">Display Name</string>
+    <string name="onboarding_name_hint">e.g., Alex Mercer</string>
+    <string name="onboarding_name_error_empty">Please enter your display name to continue.</string>
+    <string name="onboarding_name_error_short">Name must be at least 2 characters.</string>
+    <string name="onboarding_avatar_label">Pick Your Avatar</string>
+    <string name="onboarding_cta_get_started">Get Started</string>
+
+    <string name="avatar_emerald_name">Emerald Bolt</string>
+    <string name="avatar_teal_name">Cyber Pulse</string>
+    <string name="avatar_purple_name">Royal Prism</string>
+    <string name="avatar_aurora_name">Aurora Core</string>
+    <string name="avatar_custom_name">Custom Photo</string>
+    <string name="avatar_custom_title">Use Your Own Photo</string>
+    <string name="avatar_custom_subtitle">Pick from gallery (zero permissions)</string>
+    <string name="avatar_custom_selected">Custom photo selected ✓</string>
+    <string name="avatar_custom_pick_failed">Could not load selected photo.</string>
+    <string name="avatar_content_desc">Select %1$s avatar</string>
+
+    <!-- Main Dashboard (Part 2) -->
+    <string name="main_welcome_label">Welcome</string>
+    <string name="main_greeting_format">Welcome back, %1$s ✨</string>
+    <string name="main_profile_badge">OFFLINE TOOLKIT</string>
+    <string name="main_header_subtitle">All utilities run fast &amp; privately on your device</string>
+    <string name="main_section_tools">Power Tools</string>
+    <string name="main_section_offline_chip">7 Modules Ready</string>
+    <string name="main_theme_toggle_desc">Switch between light and dark theme</string>
+    <string name="main_settings_desc">Open app settings and privacy lock</string>
+    <string name="main_avatar_edit_desc">Edit local profile</string>
+    <string name="main_section_studio">Creator &amp; Media Studio</string>
+    <string name="main_section_studio_chip">New Tools</string>
+    <string name="main_section_extra">Extra Tool</string>
+    <string name="main_section_extra_chip">Utility Pack</string>
+
+    <!-- 2x2 Feature Cards -->
+    <string name="feature_status_saver_title">Status Saver</string>
+    <string name="feature_status_saver_subtitle">Save photos &amp; videos offline</string>
+
+    <string name="feature_direct_chat_title">Direct Chat</string>
+    <string name="feature_direct_chat_subtitle">Message without saving contact</string>
+
+    <string name="feature_text_repeater_title">Text Repeater</string>
+    <string name="feature_text_repeater_subtitle">Repeat words up to 1,000,000x</string>
+
+    <string name="feature_stylish_text_title">Stylish &amp; Blank</string>
+    <string name="feature_stylish_text_subtitle">Fancy fonts &amp; invisible text</string>
+
+    <!-- Bottom Utility Bar & Ad Space -->
+    <string name="utility_share_app">Share App</string>
+    <string name="utility_rate_us">Rate Us</string>
+    <string name="share_app_text">Check out WA PowerKit — your smart offline toolkit for Direct Chat, Text Repeater, Stylish Fonts, and Status Saver!</string>
+    <string name="share_chooser_title">Share WA PowerKit</string>
+    <string name="rate_dialog_title">Enjoying WA PowerKit?</string>
+    <string name="rate_dialog_message">Your feedback helps us craft more offline utilities. Open the store page to rate us 5 stars!</string>
+    <string name="rate_dialog_confirm">Rate Now</string>
+    <string name="rate_dialog_later">Maybe Later</string>
+    <string name="rate_thanks_toast">Thanks for supporting WA PowerKit!</string>
+    <string name="ad_banner_placeholder">100% Offline &amp; Private • Zero Ads • Local Storage Only</string>
+
+    <!-- Tool Workspace Screens -->
+    <string name="tool_back_desc">Back to dashboard</string>
+    <string name="tool_copy_btn">Copy Output</string>
+    <string name="tool_share_btn">Share</string>
+    <string name="tool_copied_toast">Copied to clipboard</string>
+
+    <string name="direct_chat_form_title">Quick Message</string>
+    <string name="direct_chat_form_subtitle">Start a WhatsApp conversation without adding the contact to your address book.</string>
+    <string name="direct_chat_country_label">Code</string>
+    <string name="direct_chat_default_code">+91</string>
+    <string name="direct_chat_country_hint">Code (e.g. +91)</string>
+    <string name="direct_chat_phone_hint">Phone Number</string>
+    <string name="direct_chat_msg_hint">Message (Optional)</string>
+    <string name="direct_chat_open_btn">Open Direct Chat</string>
+    <string name="direct_chat_send_btn">Send on WhatsApp</string>
+    <string name="direct_chat_code_error">Enter code</string>
+    <string name="direct_chat_phone_empty_error">Please enter a phone number.</string>
+    <string name="direct_chat_phone_error">Enter a valid phone number (at least 6 digits).</string>
+    <string name="direct_chat_whatsapp_not_installed">WhatsApp is not installed on this device.</string>
+    <string name="direct_chat_no_app">No messaging or browser app found to open link.</string>
+
+    <string name="repeater_text_hint">Enter text or emojis to repeat</string>
+    <string name="repeater_count_hint">Repeat Count</string>
+    <string name="repeater_count_helper">Max limit: 1,000,000 repeats</string>
+    <string name="repeater_default_count">10</string>
+    <string name="repeater_newline_label">Add New Line</string>
+    <string name="repeater_generate_btn">Generate Text</string>
+    <string name="repeater_text_empty_error">Please enter text or emojis to repeat.</string>
+    <string name="repeater_count_max_error">Enter a count between 1 and 1,000,000.</string>
+    <string name="repeater_input_error">Enter text and a count between 1 and 1,000,000.</string>
+    <string name="repeater_preview_title">Generated Preview</string>
+    <string name="repeater_preview_empty">Your repeated text will appear here. Tap Generate Text above to preview, copy, or share.</string>
+    <string name="repeater_stats_format">%1$dx • %2$d chars</string>
+    <string name="repeater_copy_btn">Copy Text</string>
+    <string name="repeater_share_btn">Share Directly</string>
+    <string name="repeater_nothing_to_copy">Generate some text first before copying or sharing.</string>
+    <string name="repeater_share_chooser">Share Repeated Text</string>
+    <string name="repeater_preview_truncated_note">\n\n… (Preview truncated for smooth scrolling — full text will be copied &amp; shared)</string>
+
+    <string name="stylish_tab_blank">Blank Message</string>
+    <string name="stylish_tab_fonts">Stylish Fonts</string>
+    <string name="stylish_input_hint">Type any name or text</string>
+    <string name="stylish_input_helper">14 decorative Unicode styles update live as you type</string>
+    <string name="stylish_blank_label">Invisible Blank Message</string>
+    <string name="stylish_blank_desc">Tap a line count chip below to generate an invisible Unicode message (\u2800) for WhatsApp or status posts.</string>
+    <string name="stylish_chip_5">5 Lines</string>
+    <string name="stylish_chip_10">10 Lines</string>
+    <string name="stylish_chip_25">25 Lines</string>
+    <string name="stylish_chip_50">50 Lines</string>
+    <string name="stylish_chip_100">100 Lines</string>
+    <string name="stylish_blank_status_format">Ready: %1$d invisible lines (%2$d Unicode chars)</string>
+    <string name="stylish_blank_preview_hint">[ Invisible Unicode Blank Payload Active ]</string>
+    <string name="stylish_copy_blank_btn">Copy Blank Text</string>
+    <string name="stylish_send_whatsapp_btn">Send to WhatsApp</string>
+    <string name="stylish_copied_blank_format">Copied %1$d invisible lines to clipboard!</string>
+    <string name="stylish_copied_font_format">Copied %1$s style!</string>
+    <string name="stylish_copy_icon_desc">Copy %1$s style</string>
+    <string name="stylish_fonts_count_format">%1$d Styles</string>
+
+    <string name="status_saver_desc">Pick photos or videos from your device or WhatsApp media folder privately using Android\'s zero-permission picker.</string>
+    <string name="status_saver_pick_btn">Browse Media Offline</string>
+    <string name="status_saver_selected_format">Selected %1$d media item(s) ready to share or preview.</string>
+
+    <!-- Status Saver SAF (Part 5) -->
+    <string name="status_perm_badge">ONE-TIME FOLDER ACCESS</string>
+    <string name="status_perm_title">Access WhatsApp Statuses</string>
+    <string name="status_perm_body">On Android 11–15+, tap Allow WhatsApp Folder and tap \"Use this folder\" on the .Statuses (or Media / WhatsApp) folder to view all photos &amp; videos offline.</string>
+    <string name="status_perm_path_hint">Path: Android/media/com.whatsapp/WhatsApp/Media/.Statuses</string>
+    <string name="status_perm_cta">Allow WhatsApp Folder</string>
+    <string name="status_perm_denied">Folder access was not granted. Please pick the .Statuses or WhatsApp folder to continue.</string>
+    <string name="status_tab_images">Images</string>
+    <string name="status_tab_videos">Videos</string>
+    <string name="status_change_folder_desc">Change status folder</string>
+    <string name="status_refresh_desc">Refresh statuses</string>
+    <string name="status_refresh_btn">Refresh Now</string>
+    <string name="status_connected_toast">WhatsApp folder connected!</string>
+    <string name="status_empty_images">No status images found yet. View a few statuses in WhatsApp first, then pull or reopen to refresh.</string>
+    <string name="status_empty_videos">No status videos found yet. View a few video statuses in WhatsApp first, then refresh.</string>
+    <string name="status_saved_gallery_banner">Saved to Gallery!</string>
+    <string name="status_save_failed">Could not save media file.</string>
+    <string name="status_download_desc">Save to gallery</string>
+    <string name="status_share_desc">Share status media</string>
+    <string name="status_share_chooser">Share Status</string>
+    <string name="status_video_badge">VIDEO</string>
+
+    <!-- Status Saver Upgrades -->
+    <string name="status_tab_saved">Saved</string>
+    <string name="status_empty_saved">No saved statuses yet. Tap download on any image or video status to keep it offline!</string>
+    <string name="status_wa_standard">WhatsApp</string>
+    <string name="status_wa_business">WA Business</string>
+    <string name="status_delete_desc">Delete saved status</string>
+    <string name="status_delete_title">Delete Saved Media?</string>
+    <string name="status_delete_message">This will remove the saved file from your gallery.</string>
+    <string name="status_delete_confirm">Delete</string>
+    <string name="status_deleted_toast">Deleted from gallery</string>
+    <string name="status_delete_failed">Could not delete this file.</string>
+    <string name="status_viewer_play_desc">Play or pause video</string>
+    <string name="status_viewer_save_btn">Save</string>
+    <string name="status_viewer_saved_btn">Saved</string>
+    <string name="status_view_saved_shortcut">View Saved Offline</string>
+    <string name="status_folder_picker_dialog_title">Select Status Source</string>
+
+    <!-- Direct Chat Upgrades -->
+    <string name="direct_chat_quick_templates">Quick Templates</string>
+    <string name="direct_chat_tpl_hi">Hi 👋</string>
+    <string name="direct_chat_tpl_call">Please call me back</string>
+    <string name="direct_chat_tpl_location">Send your location 📍</string>
+    <string name="direct_chat_tpl_thanks">Thank you 🙏</string>
+    <string name="direct_chat_tpl_busy">Busy right now, text later</string>
+    <string name="direct_chat_recent_title">Recent Direct Chats</string>
+    <string name="direct_chat_clear_history">Clear All</string>
+    <string name="direct_chat_history_empty">No recent chats yet. Sent numbers appear here for 1-tap reuse.</string>
+    <string name="direct_chat_delete_history_desc">Remove from history</string>
+    <string name="direct_chat_country_picker_desc">Select country code</string>
+
+    <!-- Stylish Studio Upgrades (WhatsApp Send + Text-to-Emoji) -->
+    <string name="stylish_tab_emoji">Emoji Art</string>
+    <string name="stylish_send_wa_icon_desc">Send %1$s on WhatsApp</string>
+    <string name="emoji_art_title">Text to Emoji Art</string>
+    <string name="emoji_art_input_hint">Short word or name (max 10 chars)</string>
+    <string name="emoji_art_pick_label">Choose Emoji Style</string>
+    <string name="emoji_art_copy_btn">Copy Emoji Art</string>
+    <string name="emoji_art_copied_toast">Copied Emoji Art to clipboard!</string>
+
+    <!-- Bio & Status Captions Tool -->
+    <string name="feature_captions_title">Bio &amp; Captions</string>
+    <string name="feature_captions_subtitle">Attitude, quotes &amp; status bios</string>
+    <string name="captions_search_hint">Search quotes or bios…</string>
+    <string name="captions_cat_all">All</string>
+    <string name="captions_cat_attitude">Attitude</string>
+    <string name="captions_cat_motivational">Motivation</string>
+    <string name="captions_cat_love">Love</string>
+    <string name="captions_cat_funny">Funny</string>
+    <string name="captions_cat_bio">Profile Bio</string>
+    <string name="captions_empty">No captions matched your search.</string>
+    <string name="captions_copied_toast">Caption copied!</string>
+
+    <!-- WhatsApp QR Code Generator -->
+    <string name="feature_qr_title">QR Generator</string>
+    <string name="feature_qr_subtitle">Instant WhatsApp &amp; text QR</string>
+    <string name="qr_mode_whatsapp">WhatsApp QR</string>
+    <string name="qr_mode_text">Custom Text / URL</string>
+    <string name="qr_custom_input_hint">Enter link or text for QR</string>
+    <string name="qr_color_label">QR Accent Color</string>
+    <string name="qr_color_emerald">Emerald</string>
+    <string name="qr_color_ocean">Ocean</string>
+    <string name="qr_color_purple">Purple</string>
+    <string name="qr_color_classic">Classic</string>
+    <string name="qr_generate_btn">Generate QR Code</string>
+    <string name="qr_save_btn">Save QR</string>
+    <string name="qr_share_btn">Share QR</string>
+    <string name="qr_saved_toast">QR Code saved to Pictures/WAPowerKit!</string>
+    <string name="qr_input_error">Please enter a valid number or text to generate QR.</string>
+    <string name="qr_preview_desc">Generated QR code preview</string>
+
+    <!-- 30s Video Status Splitter -->
+    <string name="feature_splitter_title">Video Splitter</string>
+    <string name="feature_splitter_subtitle">Cut videos into 30s status clips</string>
+    <string name="splitter_pick_title">Split Long Video for Status</string>
+    <string name="splitter_pick_desc">Pick any video offline. We split it cleanly into 30-second HD clips ready for WhatsApp Status without quality loss.</string>
+    <string name="splitter_pick_btn">Pick Video</string>
+    <string name="splitter_split_btn">Split into 30s Clips</string>
+    <string name="splitter_selected_info">%1$s • %2$s (%3$d clips)</string>
+    <string name="splitter_processing">Splitting video into 30s parts…</string>
+    <string name="splitter_done_format">Created %1$d clips ready to share!</string>
+    <string name="splitter_too_short">This video is already 30 seconds or shorter — ready to post directly!</string>
+    <string name="splitter_error">Could not split this video format on device.</string>
+    <string name="splitter_save_all_btn">Save All to Gallery</string>
+    <string name="splitter_saved_all_toast">Saved %1$d clip(s) to Movies/WAPowerKit!</string>
+    <string name="splitter_clip_label">Part %1$d</string>
+    <string name="splitter_share_status_btn">Share</string>
+    <string name="splitter_save_clip_desc">Save clip to gallery</string>
+    <string name="splitter_clip_duration_preview">%1$s • Tap to preview</string>
+    <string name="splitter_preview_title_format">Part %1$d of %2$d</string>
+    <string name="splitter_preview_prev_desc">Previous clip</string>
+    <string name="splitter_preview_next_desc">Next clip</string>
+    <string name="splitter_preview_play_desc">Preview video clip</string>
+    <string name="splitter_preview_error">Unable to play this video clip on your device.</string>
+    <string name="splitter_preview_missing">Clip file is no longer available. Please split the video again.</string>
+
+    <!-- Settings & Privacy App Lock -->
+    <string name="settings_title">Settings &amp; Privacy</string>
+    <string name="settings_subtitle">Personalize defaults and secure your toolkit</string>
+    <string name="settings_profile_section">Profile &amp; Appearance</string>
+    <string name="settings_edit_profile">Edit Display Name &amp; Avatar</string>
+    <string name="settings_dark_mode">Dark Emerald Theme</string>
+    <string name="settings_wa_section">WhatsApp Preference</string>
+    <string name="settings_wa_auto">Auto Detect</string>
+    <string name="settings_wa_standard">WhatsApp</string>
+    <string name="settings_wa_business">WA Business</string>
+    <string name="settings_privacy_section">App Privacy Lock</string>
+    <string name="settings_pin_lock_title">4-Digit PIN Lock</string>
+    <string name="settings_pin_lock_desc">Require PIN before opening WA PowerKit</string>
+    <string name="settings_change_pin">Change PIN</string>
+    <string name="settings_biometric_title">Fingerprint / Biometric Unlock</string>
+    <string name="settings_biometric_desc">Use device fingerprint or face unlock</string>
+    <string name="settings_data_section">Local Storage &amp; Data</string>
+    <string name="settings_clear_history">Clear Direct Chat History</string>
+    <string name="settings_reset_folder">Reset Status Folder Access</string>
+    <string name="settings_cleared_toast">Cleared successfully</string>
+    <string name="settings_pin_dialog_title">Set 4-Digit PIN</string>
+    <string name="settings_pin_dialog_hint">Enter 4 digits</string>
+    <string name="settings_pin_error">Please enter exactly 4 digits.</string>
+    <string name="settings_pin_saved">App Lock PIN saved!</string>
+
+    <string name="lock_title">WA PowerKit Locked</string>
+    <string name="lock_subtitle">Enter your 4-digit PIN to unlock</string>
+    <string name="lock_wrong_pin">Incorrect PIN. Try again.</string>
+    <string name="lock_biometric_prompt_title">Unlock WA PowerKit</string>
+    <string name="lock_biometric_prompt_sub">Verify fingerprint or face to open your toolkit</string>
+    <string name="lock_biometric_cancel">Use PIN</string>
+    <string name="lock_backspace_desc">Delete last digit</string>
+    <string name="lock_fingerprint_desc">Unlock with fingerprint</string>
+
+    <!-- Privacy Policy & Support -->
+    <string name="settings_legal_section">Privacy Policy &amp; Support</string>
+    <string name="settings_privacy_policy_btn">Privacy Policy</string>
+    <string name="settings_privacy_desc">100% offline • No personal data collected or shared</string>
+    <string name="settings_contact_us_title">Contact Us</string>
+    <string name="support_email">abhayshukla467479@gmail.com</string>
+    <string name="contact_email_subject">WA PowerKit Support &amp; Privacy</string>
+    <string name="contact_email_copied_toast">Email copied: abhayshukla467479@gmail.com</string>
+    <string name="contact_copy_email_desc">Copy support email</string>
+    <string name="contact_chooser_title">Send Email</string>
+
+    <string name="privacy_title">Privacy Policy</string>
+    <string name="privacy_subtitle">Transparent, offline-first privacy commitment</string>
+    <string name="privacy_badge">100% OFFLINE &amp; PRIVATE</string>
+    <string name="privacy_last_updated">Last updated: December 2026</string>
+    <string name="privacy_sec1_title">1. Offline-First &amp; Zero Data Collection</string>
+    <string name="privacy_sec1_body">WA PowerKit keeps all your tools, files, and captured messages strictly on your device. We do not upload, sell, or transmit your personal messages, phone numbers, contacts, photos, or videos to our servers. Optional full-screen video ads are served by Unity Ads when you tap Download, Save, or Copy (when online).</string>
+    <string name="privacy_sec2_title">2. Local Storage &amp; App Security</string>
+    <string name="privacy_sec2_body">Your Display Name, chosen avatar or custom photo, theme preference, preferred WhatsApp app, recent Direct Chat numbers, locally saved WhatsApp notifications for Deleted Messages, and optional 4-digit PIN are stored strictly in private device storage. You can clear history or messages anytime. Fingerprint or face unlock is handled entirely by Android\'s system BiometricPrompt — WA PowerKit never reads or stores biometric data.</string>
+    <string name="privacy_sec3_title">3. Permissions &amp; Media Access</string>
+    <string name="privacy_sec3_body">WA PowerKit follows least-privilege privacy practices:\n• Deleted Messages optionally uses Android Notification Access solely for WhatsApp &amp; WhatsApp Business notifications to save incoming text locally on your device.\n• Status Saver uses Android\'s Storage Access Framework (SAF) so you explicitly select and grant read access only to the .Statuses folder.\n• Custom Avatar, Video Splitter, Image to PDF Converter, Image Compressor, and Sticker Maker use Android\'s zero-permission Photo Picker, and PDF Merge &amp; Split uses Android\'s document picker without broad storage permissions.\n• Saved statuses, QR codes, compressed photos, stickers, split 30s clips, and PDFs are stored locally in Pictures/WAPowerKit, Movies/WAPowerKit, or Downloads/WAPowerKit via MediaStore (on Android 7–9 only, legacy write storage permission is requested at save time).\n• Internet and Network State permissions are used exclusively for loading Unity Ads full-screen video ads.\n• Optional App Privacy Lock uses system BiometricPrompt and never accesses or stores biometric data.</string>
+    <string name="privacy_sec4_title">4. Independent Utility Disclaimer</string>
+    <string name="privacy_sec4_body">WA PowerKit is an independent offline utility app and is not affiliated with, endorsed by, sponsored by, or officially connected with WhatsApp LLC or Meta Platforms, Inc. Direct Chat and Share features simply open installed apps on your device at your request.</string>
+    <string name="privacy_sec5_title">5. Contact Us</string>
+    <string name="privacy_sec5_body">If you have any questions, feedback, or privacy concerns regarding WA PowerKit, please contact us at:</string>
+    <string name="privacy_email_cta">Email Us</string>
+    <string name="privacy_copy_email_btn">Copy Email</string>
+    <string name="onboarding_privacy_link">View Privacy Policy (100% Offline)</string>
+    <string name="settings_biometric_unavailable">Biometric hardware or fingerprint is not set up on this device.</string>
+    <string name="storage_permission_save_denied">Storage permission is needed to save files on this Android version.</string>
+
+    <!-- Bug Fix UX Strings -->
+    <string name="onboarding_edit_badge">EDIT LOCAL PROFILE</string>
+    <string name="onboarding_edit_title">Edit Your Profile</string>
+    <string name="onboarding_edit_subtitle">Update your display name or pick a new avatar photo.</string>
+    <string name="onboarding_cta_save">Save Changes</string>
+    <string name="settings_verify_pin_title">Enter Current PIN</string>
+    <string name="settings_verify_pin_hint">Current 4-digit PIN</string>
+    <string name="settings_wrong_current_pin">Incorrect current PIN.</string>
+    <string name="repeater_too_large_error">Output exceeds device memory limit. Use shorter text or fewer repeats.</string>
+    <string name="repeater_clipboard_partial_toast">Copied max safe text (180k chars). Use Share Directly for full output!</string>
+    <string name="status_perm_needed_tab">Folder access not granted yet. Tap the folder icon in the top-right corner to allow your .Statuses folder.</string>
+    <string name="status_already_saved_toast">Already saved to gallery!</string>
+
+    <!-- Extra Tool: Image to PDF Converter -->
+    <string name="feature_pdf_title">Image to PDF Converter</string>
+    <string name="feature_pdf_subtitle">Convert photos to PDF &amp; set file size</string>
+    <string name="pdf_pick_title">Select Photos for PDF</string>
+    <string name="pdf_pick_desc">Pick one or more photos offline, choose your desired maximum PDF file size, and download cleanly.</string>
+    <string name="pdf_pick_btn">Pick Photos</string>
+    <string name="pdf_add_more_btn">Add More</string>
+    <string name="pdf_clear_photos_btn">Clear</string>
+    <string name="pdf_selected_count_format">%1$d photo(s) selected</string>
+    <string name="pdf_page_badge_format">Page %1$d</string>
+    <string name="pdf_remove_photo_desc">Remove photo</string>
+    <string name="pdf_size_section_title">Target PDF File Size</string>
+    <string name="pdf_size_section_desc">Pick a preset or enter your own max size limit in KB or MB.</string>
+    <string name="pdf_preset_original">Original</string>
+    <string name="pdf_preset_200kb">200 KB</string>
+    <string name="pdf_preset_500kb">500 KB</string>
+    <string name="pdf_preset_1mb">1 MB</string>
+    <string name="pdf_preset_2mb">2 MB</string>
+    <string name="pdf_preset_custom">Custom</string>
+    <string name="pdf_custom_size_hint">Max Size (e.g. 300)</string>
+    <string name="pdf_unit_kb">KB</string>
+    <string name="pdf_unit_mb">MB</string>
+    <string name="pdf_filename_hint">PDF File Name (Optional)</string>
+    <string name="pdf_convert_btn">Convert to PDF</string>
+    <string name="pdf_converting_status">Creating PDF &amp; optimizing size…</string>
+    <string name="pdf_result_title">PDF Ready!</string>
+    <string name="pdf_result_stats_format">%1$s • %2$d page(s)</string>
+    <string name="pdf_result_target_note">Compressed within your %1$s target limit</string>
+    <string name="pdf_result_min_note">Compressed to smallest readable size for %1$d page(s)</string>
+    <string name="pdf_result_original_note">Saved at crisp original quality</string>
+    <string name="pdf_download_btn">Download PDF</string>
+    <string name="pdf_downloaded_btn">Downloaded ✓</string>
+    <string name="pdf_share_btn">Share PDF</string>
+    <string name="pdf_no_photos_error">Please pick at least 1 photo first.</string>
+    <string name="pdf_invalid_size_error">Enter a valid target file size (50 KB to 25 MB).</string>
+    <string name="pdf_convert_error">Could not convert selected images into PDF.</string>
+    <string name="pdf_saved_toast">PDF saved to Downloads/WAPowerKit!</string>
+    <string name="pdf_save_failed_toast">Could not save PDF to Downloads.</string>
+    <string name="pdf_permission_needed_toast">Storage permission is needed to save PDF on this Android version.</string>
+    <string name="pdf_share_chooser">Share PDF Document</string>
+    <string name="pdf_max_limit_toast">Maximum 20 photos can be added at once.</string>
+
+    <!-- Extra Tool: Image Compressor (MB to KB) -->
+    <string name="feature_compress_title">Image Compressor</string>
+    <string name="feature_compress_subtitle">Shrink photos MB to KB offline</string>
+    <string name="compress_pick_title">Select Photo to Compress</string>
+    <string name="compress_pick_desc">Pick any photo privately and reduce its file size from MB to KB while keeping clear detail.</string>
+    <string name="compress_pick_btn">Pick Photo</string>
+    <string name="compress_change_btn">Change Photo</string>
+    <string name="compress_preview_desc">Selected photo preview</string>
+    <string name="compress_original_info_format">Original: %1$s • %2$d × %3$d</string>
+    <string name="compress_target_title">Target Photo Size</string>
+    <string name="compress_target_desc">Choose a quick KB/MB preset or set your own exact size limit.</string>
+    <string name="compress_preset_50kb">50 KB</string>
+    <string name="compress_preset_100kb">100 KB</string>
+    <string name="compress_preset_200kb">200 KB</string>
+    <string name="compress_preset_500kb">500 KB</string>
+    <string name="compress_preset_1mb">1 MB</string>
+    <string name="compress_custom_hint">Target Size (e.g. 150)</string>
+    <string name="compress_action_btn">Compress Photo</string>
+    <string name="compress_processing">Optimizing photo size…</string>
+    <string name="compress_result_badge">COMPRESSED</string>
+    <string name="compress_result_stats_format">%1$s → %2$s (%3$d%% saved)</string>
+    <string name="compress_result_dims_format">Output: %1$d × %2$d • Quality %3$d%%</string>
+    <string name="compress_result_target_note">Successfully compressed within your %1$s target.</string>
+    <string name="compress_result_min_note">Compressed to the smallest clear size possible.</string>
+    <string name="compress_save_btn">Save Photo</string>
+    <string name="compress_saved_btn">Saved ✓</string>
+    <string name="compress_share_btn">Share</string>
+    <string name="compress_no_photo_error">Please pick a photo first.</string>
+    <string name="compress_invalid_size_error">Enter a valid target size (20 KB to 20 MB).</string>
+    <string name="compress_failed_error">Could not compress this photo.</string>
+    <string name="compress_saved_toast">Compressed photo saved to Pictures/WAPowerKit!</string>
+    <string name="compress_save_failed_toast">Could not save compressed photo.</string>
+    <string name="compress_share_chooser">Share Compressed Photo</string>
+
+    <!-- Extra Tool: Photo to Sticker Maker -->
+    <string name="feature_sticker_title">Sticker Maker</string>
+    <string name="feature_sticker_subtitle">Shape cutout, border &amp; text</string>
+    <string name="sticker_pick_title">Create Custom Sticker</string>
+    <string name="sticker_pick_desc">Pick any photo, cut it into a clean shape with a sticker border, add caption text, and share directly.</string>
+    <string name="sticker_pick_btn">Pick Photo</string>
+    <string name="sticker_change_btn">Change Photo</string>
+    <string name="sticker_preview_desc">Sticker live preview</string>
+    <string name="sticker_shape_label">Cutout Shape</string>
+    <string name="sticker_shape_circle">Circle</string>
+    <string name="sticker_shape_rounded">Rounded</string>
+    <string name="sticker_shape_square">Square</string>
+    <string name="sticker_shape_heart">Heart</string>
+    <string name="sticker_shape_star">Star</string>
+    <string name="sticker_border_label">Sticker Border</string>
+    <string name="sticker_border_white">White</string>
+    <string name="sticker_border_gold">Gold</string>
+    <string name="sticker_border_teal">Neon Teal</string>
+    <string name="sticker_border_rose">Rose</string>
+    <string name="sticker_border_none">None</string>
+    <string name="sticker_text_hint">Sticker Text (Optional, e.g. Good Morning!)</string>
+    <string name="sticker_text_color_label">Text Color</string>
+    <string name="sticker_color_white">White</string>
+    <string name="sticker_color_yellow">Yellow</string>
+    <string name="sticker_color_emerald">Emerald</string>
+    <string name="sticker_color_black">Dark</string>
+    <string name="sticker_save_btn">Save Sticker</string>
+    <string name="sticker_saved_btn">Saved ✓</string>
+    <string name="sticker_share_wa_btn">Share WhatsApp</string>
+    <string name="sticker_no_photo_error">Please pick a photo first to create a sticker.</string>
+    <string name="sticker_saved_toast">Sticker saved to Pictures/WAPowerKit!</string>
+    <string name="sticker_save_failed_toast">Could not save sticker.</string>
+    <string name="sticker_share_chooser">Share Sticker</string>
+
+    <!-- Extra Tool: PDF Merge & Split -->
+    <string name="feature_pdf_tools_title">PDF Merge &amp; Split</string>
+    <string name="feature_pdf_tools_subtitle">Combine PDFs or extract page ranges</string>
+    <string name="pdf_tools_mode_merge">Merge PDFs</string>
+    <string name="pdf_tools_mode_split">Split PDF</string>
+    <string name="pdf_merge_title">Combine Multiple PDFs</string>
+    <string name="pdf_merge_desc">Select 2 to 10 PDF documents to join them into a single clean PDF offline.</string>
+    <string name="pdf_merge_pick_btn">Add PDF Files</string>
+    <string name="pdf_merge_count_format">%1$d PDF(s) • %2$d total page(s)</string>
+    <string name="pdf_merge_item_pages_format">%1$d page(s)</string>
+    <string name="pdf_merge_remove_desc">Remove PDF file</string>
+    <string name="pdf_merge_action_btn">Merge PDFs Now</string>
+    <string name="pdf_merge_min_error">Please add at least 2 PDF files to merge.</string>
+    <string name="pdf_merge_max_toast">Maximum 10 PDF files can be merged at once.</string>
+    <string name="pdf_split_title">Split PDF by Page Range</string>
+    <string name="pdf_split_desc">Pick any PDF file and extract only the pages you need into a fresh PDF.</string>
+    <string name="pdf_split_pick_btn">Pick PDF File</string>
+    <string name="pdf_split_change_btn">Change PDF</string>
+    <string name="pdf_split_selected_format">%1$s • %2$d page(s)</string>
+    <string name="pdf_split_from_hint">From Page</string>
+    <string name="pdf_split_to_hint">To Page</string>
+    <string name="pdf_split_quick_first_half">First Half</string>
+    <string name="pdf_split_quick_second_half">Second Half</string>
+    <string name="pdf_split_quick_page1">Page 1 Only</string>
+    <string name="pdf_split_action_btn">Split PDF Now</string>
+    <string name="pdf_split_no_file_error">Please pick a PDF file first.</string>
+    <string name="pdf_split_range_error">Enter a valid page range between 1 and %1$d.</string>
+    <string name="pdf_tools_processing">Processing PDF pages offline…</string>
+    <string name="pdf_tools_failed_error">Could not process this PDF file. Make sure it is not password-protected.</string>
+    <string name="pdf_tools_filename_hint">Output File Name (Optional)</string>
+    <string name="pdf_tools_result_merge_note">All selected PDFs merged cleanly into one file.</string>
+    <string name="pdf_tools_result_split_note">Extracted pages %1$d–%2$d into a new PDF.</string>
+
+    <!-- Engagement: Hindi & Hinglish Shayari & Festival Status -->
+    <string name="feature_shayari_title">Shayari &amp; Wishes</string>
+    <string name="feature_shayari_subtitle">Hindi, Hinglish &amp; festival status</string>
+    <string name="shayari_search_hint">Search Hindi shayari, wishes…</string>
+    <string name="shayari_cat_all">All</string>
+    <string name="shayari_cat_morning">Good Morning</string>
+    <string name="shayari_cat_festival">Festival</string>
+    <string name="shayari_cat_attitude">Attitude</string>
+    <string name="shayari_cat_love">Love</string>
+    <string name="shayari_cat_sad">Sad &amp; Life</string>
+    <string name="shayari_cat_motivation">Motivation</string>
+    <string name="shayari_copied_toast">Shayari copied!</string>
+    <string name="shayari_empty">No shayari or wishes matched your search.</string>
+
+    <!-- Smart Rate Us & Share Growth Prompt -->
+    <string name="smart_rate_title">Loving WA PowerKit? ⭐</string>
+    <string name="smart_rate_message">You\'ve already saved %1$d files offline! A quick 5-star rating on the store helps us keep adding more free tools for you.</string>
+    <string name="smart_rate_positive">Rate 5 Stars</string>
+    <string name="smart_rate_neutral">Share App</string>
+    <string name="smart_rate_negative">Later</string>
+    <!-- Deleted Messages Recovery -->
+    <string name="feature_deleted_title">Deleted Messages</string>
+    <string name="feature_deleted_subtitle">Read deleted WhatsApp texts locally</string>
+    <string name="deleted_perm_badge_on">PROTECTION ACTIVE</string>
+    <string name="deleted_perm_badge_off">ACCESS REQUIRED</string>
+    <string name="deleted_perm_title_on">Notification Access Enabled</string>
+    <string name="deleted_perm_title_off">Enable Notification Access</string>
+    <string name="deleted_perm_desc_on">Listening locally to WhatsApp &amp; WA Business notifications. Deleted texts stay saved safely on your device.</string>
+    <string name="deleted_perm_desc_off">Allow Notification Access for WA PowerKit to capture incoming WhatsApp &amp; WA Business texts locally before they get deleted.</string>
+    <string name="deleted_open_notif_btn">Notification Access</string>
+    <string name="deleted_miui_autostart_btn">MIUI / Battery Settings</string>
+    <string name="deleted_search_hint">Search sender or message…</string>
+    <string name="deleted_saved_count_format">%1$d Saved Message(s)</string>
+    <string name="deleted_clear_all_btn">Clear All</string>
+    <string name="deleted_clear_dialog_title">Clear All Saved Messages?</string>
+    <string name="deleted_clear_dialog_message">This will permanently delete all locally saved WhatsApp messages from this list.</string>
+    <string name="deleted_clear_confirm">Clear All</string>
+    <string name="deleted_cleared_toast">All saved messages cleared</string>
+    <string name="deleted_empty_no_perm">Turn on Notification Access above, then any new WhatsApp or WA Business message will appear here automatically.</string>
+    <string name="deleted_empty_waiting">No messages captured yet. Incoming WhatsApp &amp; WA Business notifications will be saved here automatically.</string>
+    <string name="deleted_empty_search">No saved messages match your search.</string>
+    <string name="deleted_copied_toast">Copied!</string>
+    <string name="deleted_copy_desc">Copy message text</string>
+    <string name="deleted_delete_item_desc">Delete saved message</string>
+    <string name="deleted_badge_whatsapp">WhatsApp</string>
+    <string name="deleted_badge_business">WA Business</string>
+    <string name="deleted_settings_open_error">Could not open system settings on this device.</string>
+    <string name="deleted_miui_fallback_toast">Opened Battery / App settings — allow Autostart or No Restrictions for best reliability.</string>
+</resources>

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Brand Palette -->
+    <color name="emerald_deep">#00A86B</color>
+    <color name="emerald_vibrant">#00C982</color>
+    <color name="emerald_dark">#007A4D</color>
+    <color name="emerald_container_dark">#0C3B2B</color>
+    <color name="emerald_container_light">#CCF5E4</color>
+
+    <color name="teal_electric">#00E5FF</color>
+    <color name="teal_glow">#5EEFFF</color>
+    <color name="teal_container_dark">#0A3640</color>
+    <color name="teal_container_light">#CCF8FF</color>
+
+    <color name="purple_royal">#7C4DFF</color>
+    <color name="purple_glow">#A382FF</color>
+    <color name="purple_container_dark">#271A52</color>
+    <color name="purple_container_light">#E8DEFF</color>
+
+    <!-- Feature Card Gradients -->
+    <!-- Card 1: Emerald-Teal -->
+    <color name="card_emerald_start">#00A86B</color>
+    <color name="card_emerald_mid">#00BFA5</color>
+    <color name="card_emerald_end">#00ACC1</color>
+
+    <!-- Card 2: Ocean-Royal Blue -->
+    <color name="card_ocean_start">#0288D1</color>
+    <color name="card_ocean_mid">#1565C0</color>
+    <color name="card_ocean_end">#3949AB</color>
+
+    <!-- Card 3: Violet-Magenta -->
+    <color name="card_violet_start">#7C4DFF</color>
+    <color name="card_violet_mid">#9C27B0</color>
+    <color name="card_violet_end">#E91E63</color>
+
+    <!-- Card 4: Sunset Orange-Gold -->
+    <color name="card_sunset_start">#FF5722</color>
+    <color name="card_sunset_mid">#FF8F00</color>
+    <color name="card_sunset_end">#FFB300</color>
+
+    <!-- Card 5: Rose-Coral Pink (Captions & Bio) -->
+    <color name="card_rose_start">#F06292</color>
+    <color name="card_rose_mid">#E91E63</color>
+    <color name="card_rose_end">#AD1457</color>
+
+    <!-- Card 6: Cyber Cyan-Indigo (QR Generator) -->
+    <color name="card_cyan_start">#00BCD4</color>
+    <color name="card_cyan_mid">#00838F</color>
+    <color name="card_cyan_end">#3949AB</color>
+
+    <!-- Card 7: Neon Mint-Teal (30s Video Splitter) -->
+    <color name="card_mint_start">#00C853</color>
+    <color name="card_mint_mid">#00BFA5</color>
+    <color name="card_mint_end">#00796B</color>
+
+    <!-- Settings & Privacy Lock Gradient -->
+    <color name="card_indigo_start">#5C6BC0</color>
+    <color name="card_indigo_mid">#3949AB</color>
+    <color name="card_indigo_end">#1A237E</color>
+
+    <color name="delete_red">#E53935</color>
+
+    <!-- Atmospheric Dark-Emerald Backdrop & Surfaces -->
+    <color name="bg_obsidian">#061311</color>
+    <color name="bg_abyss">#091F1C</color>
+    <color name="bg_midnight_purple">#10122A</color>
+    <color name="surface_dark">#0D1F1C</color>
+    <color name="surface_dark_elevated">#132B27</color>
+    <color name="surface_dark_card">#16332E</color>
+    <color name="outline_dark">#265249</color>
+
+    <!-- Sleek Light Surfaces -->
+    <color name="bg_light">#F2FAF7</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="surface_light_elevated">#E4F4EE</color>
+    <color name="outline_light">#B9DDD1</color>
+
+    <!-- Glassmorphism & Glow Accents -->
+    <color name="glass_surface">#CC0E2420</color>
+    <color name="glass_surface_inner">#9914312B</color>
+    <color name="glass_stroke_teal">#6600E5FF</color>
+    <color name="glass_stroke_white">#2EFFFFFF</color>
+    <color name="glow_emerald_soft">#4000A86B</color>
+    <color name="glow_teal_soft">#4D00E5FF</color>
+    <color name="glow_purple_soft">#407C4DFF</color>
+
+    <!-- Typography & Semantic Colors -->
+    <color name="text_primary_dark">#F2FFF9</color>
+    <color name="text_secondary_dark">#A5CFC3</color>
+    <color name="text_muted_dark">#6E998D</color>
+    <color name="text_primary_light">#07211A</color>
+    <color name="text_secondary_light">#3D6157</color>
+    <color name="card_subtitle_white">#E6FFFFFF</color>
+    <color name="error_coral">#FF5C7A</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

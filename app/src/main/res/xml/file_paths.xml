@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <cache-path
+        name="qr_share"
+        path="qr_share/" />
+    <cache-path
+        name="split_clips"
+        path="split_clips/" />
+    <cache-path
+        name="shared_text"
+        path="shared_text/" />
+    <cache-path
+        name="pdf_output"
+        path="pdf_output/" />
+    <cache-path
+        name="compressed_images"
+        path="compressed_images/" />
+    <cache-path
+        name="sticker_output"
+        path="sticker_output/" />
+</paths>

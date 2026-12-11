@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.WAPowerKit" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/emerald_vibrant</item>
+        <item name="colorOnPrimary">@color/bg_obsidian</item>
+        <item name="colorPrimaryContainer">@color/emerald_container_dark</item>
+        <item name="colorOnPrimaryContainer">@color/text_primary_dark</item>
+
+        <item name="colorSecondary">@color/teal_electric</item>
+        <item name="colorOnSecondary">@color/bg_obsidian</item>
+        <item name="colorSecondaryContainer">@color/teal_container_dark</item>
+        <item name="colorOnSecondaryContainer">@color/text_primary_dark</item>
+
+        <item name="colorTertiary">@color/purple_glow</item>
+        <item name="colorOnTertiary">@color/white</item>
+        <item name="colorTertiaryContainer">@color/purple_container_dark</item>
+        <item name="colorOnTertiaryContainer">@color/text_primary_dark</item>
+
+        <item name="android:colorBackground">@color/bg_obsidian</item>
+        <item name="colorSurface">@color/surface_dark</item>
+        <item name="colorOnSurface">@color/text_primary_dark</item>
+        <item name="colorSurfaceVariant">@color/surface_dark_elevated</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary_dark</item>
+        <item name="colorOutline">@color/outline_dark</item>
+        <item name="colorError">@color/error_coral</item>
+
+        <item name="fontFamily">@font/plus_jakarta_sans</item>
+        <item name="android:fontFamily">@font/plus_jakarta_sans</item>
+
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.WAPowerKit.Small</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.WAPowerKit.Medium</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.WAPowerKit.Large</item>
+
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

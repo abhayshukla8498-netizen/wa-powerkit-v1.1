@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+
+    <path android:pathData="M36,4 A32,32 0 1,1 35.99,4 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="6"
+                android:startY="10"
+                android:endX="66"
+                android:endY="62"
+                android:type="linear">
+                <item android:color="#FF00A86B" android:offset="0.0" />
+                <item android:color="#FF00E5FF" android:offset="0.5" />
+                <item android:color="#FF7C4DFF" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <path
+        android:fillColor="#26FFFFFF"
+        android:pathData="M36,10 A26,26 0 1,1 35.99,10 Z" />
+
+    <!-- Aurora Starburst Ring -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M36,16 L39.2,27.2 L50,24 L42.2,32.8 L53,36 L42.2,39.2 L50,48 L39.2,44.8 L36,56 L32.8,44.8 L22,48 L29.8,39.2 L19,36 L29.8,32.8 L22,24 L32.8,27.2 Z" />
+
+    <!-- Center Core Circle -->
+    <path
+        android:fillColor="#FF0D1F1C"
+        android:pathData="M36,28 A8,8 0 1,1 35.99,28 Z" />
+    <path
+        android:fillColor="#FF00E5FF"
+        android:pathData="M36,31.5 A4.5,4.5 0 1,1 35.99,31.5 Z" />
+</vector>

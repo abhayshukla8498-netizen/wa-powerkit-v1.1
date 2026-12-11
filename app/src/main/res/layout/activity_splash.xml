@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/splashRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_splash_gradient"
+    tools:context=".SplashActivity">
+
+    <!-- Ambient Emerald Glow Top-Left -->
+    <View
+        android:id="@+id/glowOrbEmerald"
+        android:layout_width="320dp"
+        android:layout_height="320dp"
+        android:layout_marginStart="-90dp"
+        android:layout_marginTop="-80dp"
+        android:background="@drawable/bg_glow_orb_emerald"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Ambient Purple Glow Bottom-Right -->
+    <View
+        android:id="@+id/glowOrbPurple"
+        android:layout_width="340dp"
+        android:layout_height="340dp"
+        android:layout_marginEnd="-100dp"
+        android:layout_marginBottom="-90dp"
+        android:background="@drawable/bg_glow_orb_purple"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Pulsing Teal Glow Behind Logo -->
+    <View
+        android:id="@+id/glowOrbCenter"
+        android:layout_width="240dp"
+        android:layout_height="240dp"
+        android:background="@drawable/bg_glow_orb_teal"
+        app:layout_constraintBottom_toBottomOf="@id/ivSplashLogo"
+        app:layout_constraintEnd_toEndOf="@id/ivSplashLogo"
+        app:layout_constraintStart_toStartOf="@id/ivSplashLogo"
+        app:layout_constraintTop_toTopOf="@id/ivSplashLogo" />
+
+    <!-- Custom Vector App Icon -->
+    <ImageView
+        android:id="@+id/ivSplashLogo"
+        android:layout_width="128dp"
+        android:layout_height="128dp"
+        android:contentDescription="@string/splash_logo_desc"
+        android:src="@drawable/ic_splash_logo"
+        app:layout_constraintBottom_toTopOf="@id/tvAppName"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed" />
+
+    <!-- Bold Stylish App Title -->
+    <TextView
+        android:id="@+id/tvAppName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:fontFamily="@font/outfit"
+        android:letterSpacing="-0.02"
+        android:text="@string/app_name"
+        android:textColor="@color/text_primary_dark"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@id/tvTagline"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/ivSplashLogo" />
+
+    <!-- Tagline -->
+    <TextView
+        android:id="@+id/tvTagline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:fontFamily="@font/plus_jakarta_sans"
+        android:letterSpacing="0.02"
+        android:text="@string/splash_tagline"
+        android:textColor="@color/text_secondary_dark"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvAppName" />
+
+    <!-- Subtle Bottom Offline Pill -->
+    <LinearLayout
+        android:id="@+id/llOfflineBadge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="36dp"
+        android:background="@drawable/bg_pill_badge"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <ImageView
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_shield_offline" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:fontFamily="@font/plus_jakarta_sans"
+            android:text="@string/splash_offline_badge"
+            android:textColor="@color/teal_electric"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

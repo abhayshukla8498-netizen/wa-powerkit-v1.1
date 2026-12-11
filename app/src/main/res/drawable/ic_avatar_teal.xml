@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+
+    <path android:pathData="M36,4 A32,32 0 1,1 35.99,4 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="8"
+                android:startY="8"
+                android:endX="64"
+                android:endY="64"
+                android:type="linear">
+                <item android:color="#FF00E5FF" android:offset="0.0" />
+                <item android:color="#FF00839E" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <path
+        android:fillColor="#22FFFFFF"
+        android:pathData="M36,10 A26,26 0 1,1 35.99,10 Z" />
+
+    <!-- Modern Tech Headphones + Head -->
+    <path
+        android:fillColor="#FF07252B"
+        android:pathData="M21,31 C21,22.7 27.7,16 36,16 C44.3,16 51,22.7 51,31 L48,31 C48,24.4 42.6,19 36,19 C29.4,19 24,24.4 24,31 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M36,21 C30.5,21 26,25.5 26,31 C26,36.5 30.5,41 36,41 C41.5,41 46,36.5 46,31 C46,25.5 41.5,21 36,21 Z" />
+    <!-- Ear Cups -->
+    <path
+        android:fillColor="#FF7C4DFF"
+        android:pathData="M19,28 C19,26.9 19.9,26 21,26 L24,26 L24,36 L21,36 C19.9,36 19,35.1 19,34 Z" />
+    <path
+        android:fillColor="#FF7C4DFF"
+        android:pathData="M48,26 L51,26 C52.1,26 53,26.9 53,28 L53,34 C53,35.1 52.1,36 51,36 L48,36 Z" />
+    <!-- Eyes & Smile -->
+    <path
+        android:fillColor="#FF07252B"
+        android:pathData="M31.5,29.5 A1.6,1.6 0 1,1 31.49,29.5 Z M40.5,29.5 A1.6,1.6 0 1,1 40.49,29.5 Z" />
+    <path
+        android:strokeColor="#FF00839E"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M32.5,35 C34.5,37 37.5,37 39.5,35" />
+    <!-- Shoulders -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M18,59 C19.8,50.5 27.1,45 36,45 C44.9,45 52.2,50.5 54,59 C49,63.4 42.8,66 36,66 C29.2,66 23,63.4 18,59 Z" />
+</vector>

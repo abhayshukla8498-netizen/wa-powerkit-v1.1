@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.WAPowerKit" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/emerald_deep</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/emerald_container_light</item>
+        <item name="colorOnPrimaryContainer">@color/text_primary_light</item>
+
+        <item name="colorSecondary">@color/teal_electric</item>
+        <item name="colorOnSecondary">@color/bg_obsidian</item>
+        <item name="colorSecondaryContainer">@color/teal_container_light</item>
+        <item name="colorOnSecondaryContainer">@color/text_primary_light</item>
+
+        <item name="colorTertiary">@color/purple_royal</item>
+        <item name="colorOnTertiary">@color/white</item>
+        <item name="colorTertiaryContainer">@color/purple_container_light</item>
+        <item name="colorOnTertiaryContainer">@color/text_primary_light</item>
+
+        <item name="android:colorBackground">@color/bg_light</item>
+        <item name="colorSurface">@color/surface_light</item>
+        <item name="colorOnSurface">@color/text_primary_light</item>
+        <item name="colorSurfaceVariant">@color/surface_light_elevated</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary_light</item>
+        <item name="colorOutline">@color/outline_light</item>
+        <item name="colorError">@color/error_coral</item>
+
+        <item name="fontFamily">@font/plus_jakarta_sans</item>
+        <item name="android:fontFamily">@font/plus_jakarta_sans</item>
+
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.WAPowerKit.Small</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.WAPowerKit.Medium</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.WAPowerKit.Large</item>
+
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="Theme.WAPowerKit" parent="Base.Theme.WAPowerKit" />
+
+    <!-- Immersive Dark-Emerald Gradient Theme for Splash & Onboarding -->
+    <style name="Theme.WAPowerKit.Immersive" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/emerald_deep</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/teal_electric</item>
+        <item name="colorOnSecondary">@color/bg_obsidian</item>
+        <item name="colorTertiary">@color/purple_royal</item>
+        <item name="colorSurface">@color/surface_dark</item>
+        <item name="colorOnSurface">@color/text_primary_dark</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary_dark</item>
+        <item name="colorOutline">@color/outline_dark</item>
+        <item name="colorError">@color/error_coral</item>
+        <item name="android:windowBackground">@color/bg_obsidian</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="fontFamily">@font/plus_jakarta_sans</item>
+        <item name="android:fontFamily">@font/plus_jakarta_sans</item>
+    </style>
+
+    <!-- Shape Appearances (20dp rounded corners) -->
+    <style name="ShapeAppearance.WAPowerKit.Small" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <style name="ShapeAppearance.WAPowerKit.Medium" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">20dp</item>
+    </style>
+
+    <style name="ShapeAppearance.WAPowerKit.Large" parent="ShapeAppearance.Material3.LargeComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">20dp</item>
+    </style>
+
+    <!-- Typography Styles -->
+    <style name="TextAppearance.WAPowerKit.Display" parent="TextAppearance.Material3.DisplaySmall">
+        <item name="fontFamily">@font/outfit</item>
+        <item name="android:fontFamily">@font/outfit</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+
+    <style name="TextAppearance.WAPowerKit.Headline" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="fontFamily">@font/outfit</item>
+        <item name="android:fontFamily">@font/outfit</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.WAPowerKit.Title" parent="TextAppearance.Material3.TitleMedium">
+        <item name="fontFamily">@font/outfit</item>
+        <item name="android:fontFamily">@font/outfit</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.WAPowerKit.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="fontFamily">@font/plus_jakarta_sans</item>
+        <item name="android:fontFamily">@font/plus_jakarta_sans</item>
+    </style>
+
+    <!-- Reusable Surface Card Style (20dp corner radius, soft elevation shadow) -->
+    <style name="Widget.WAPowerKit.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">20dp</item>
+        <item name="cardElevation">8dp</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="strokeColor">?attr/colorOutline</item>
+        <item name="cardBackgroundColor">?attr/colorSurface</item>
+    </style>
+
+    <!-- Glassmorphic TextInputLayout Style -->
+    <style name="Widget.WAPowerKit.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">20dp</item>
+        <item name="boxCornerRadiusTopEnd">20dp</item>
+        <item name="boxCornerRadiusBottomStart">20dp</item>
+        <item name="boxCornerRadiusBottomEnd">20dp</item>
+        <item name="boxStrokeWidth">1.5dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+        <item name="boxBackgroundColor">@color/glass_surface_inner</item>
+        <item name="boxStrokeColor">@color/input_stroke_selector</item>
+        <item name="hintTextColor">@color/teal_electric</item>
+        <item name="android:textColorHint">@color/text_secondary_dark</item>
+        <item name="errorTextColor">@color/error_coral</item>
+        <item name="boxStrokeErrorColor">@color/error_coral</item>
+    </style>
+</resources>
